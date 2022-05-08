@@ -64,5 +64,5 @@ To make the customers able to move, a pathing system was implemented. When a cus
 
 ![image](https://user-images.githubusercontent.com/43032726/167316210-bcd7dea0-94af-4a21-8d9a-9fb9dfa9f9cd.png)
 
-This implementation keeps the tree clean and makes it possible to create multiple paths easily.
+This implementation keeps the tree clean and makes it possible to create multiple paths easily. See more [here](https://github.com/ikylios/GPC2022/issues/6).
 
