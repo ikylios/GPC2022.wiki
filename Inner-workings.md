@@ -34,6 +34,7 @@ Used to check all food related logic. Contains all possible meals, work-in-progr
 All objects that the player needs to interact with extend `Interactable`. This scene+script package serves as a makeshift interface, as GDscript doesn't directly support interfaces. Interactable contains an `Area2D` called Interaction Area, and receiver methods that react to the player entering and exiting the Interaction Area. The method `interact()` is overwritten according to object functionality.
 
 ### Player
+Notable here is the state system to handle movement animation. The method `_physics_process(delta)` listens for keyboard input from WASD keys. This input is translated to a direction in `input_to_direction(x, y)`: up, down, left or right. The current state of the player is also updated in this function. If the player is moving and holding an object, the state is `CARRY`. If the player is not moving and holding an object, the state is `IDLE_CARRY`. The same logic is applied when the player is not carrying an item, making the two possible states `IDLE` and `WALK`. Depending on the state and the recent direction of movement, a name can be formatted to fetch the correct animation to be used for the player character. The most recent direction is stored in the variable `prev_movement`. Slight changes to the carried item's position is done using direction.
 
 ### Furniture
 
