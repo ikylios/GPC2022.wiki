@@ -1,0 +1,37 @@
+# Main scene: Restaurant, Food index
+
+![image](https://user-images.githubusercontent.com/43032726/167306725-3dc89ff7-a9d2-4557-a78e-bb413d26bbe9.png)
+
+### Restaurant
+The `Restaurant` scene is where most of the game logic handling is done. A list of customers for the day is kept in an array, and the number of customers that are yet to be served is tracked in `customers_to_serve`. The restaurant scene utilises a state manager through Godot's `group`s. 
+
+#### Begin day
+The `Main` calls `Restaurant` to begin a new day with `start_day()`. 2-6 customers are generated from a list of customer types - for now, the list contains a ghost type customer only. After this, `enter_restaurant()` is called. A customer is `pop`ped from the array, added to the group "entering_customers" and made to enter through the front door. 
+
+#### Customer arrival
+Each time a customer has finished a path, a signal `done_moving` is fired and received by `_on_finished_moving()`. This method checks whether any free seats are available: seats are either in group "free_seats" or "taken_seats". If there are free seats, seat_customer() is called, and the customer is moved to group "new_customers". If there are no free seats, the customer stays put and waits for a free seat.
+
+#### Customer seating
+The method `seat_customer()` pops the first free seat in "free_seats" and the first customer in "new_customers" and moves the customer to the position of the free seat. Lastly, the customer is moved to "customers" and the seat is moved to "taken_seats".
+
+#### Serving a customer
+A customer that is in the group "customers" waits patiently for the player to prepare their order. Order management is done between the player and the customer (see Interactables). When customer `leave()`s, `leaving_seat_in_point(customer, point)` of the Restaurant scene is called. The seat that is being freed is moved back to the group "free_seats", the customer is moved to the `Exit_door`, the customer count is updated and finally, `customer_arrival()` is called. `update_customer_count()` subtracts 1 from the current count. If the amount of `customers_to_serve` is 0, the day has ended. An `end_day` signal is emitted.
+
+#### End day
+The `end_day` signal is received by the function `_on_Restaurant_end_day()`. The method subtracts from the days that are remaining, and launches a fading animation handled by `Transition_screen`. If there are still playable days, `begin_day()` is called. Here, an animation is played, and `start_day()` in the Restaurant scene is called. Note that `Main` calls `begin_day()` at its initiation (= `_ready()`).
+
+### Food index
+Used to check all food related logic. Contains all possible meals, work-in-progress meals and ingredients. This data is saved in an external [.json file]((https://github.com/ikylios/GPC2022/blob/main/src/assets/foods.json)). Each entry contains info on 
+* **name:** food name
+* **path:** path to sprite image
+* food properties: **cuttable**? **friable**? **bakeable**?
+* **ingredients**: if the food is a meal, that is, it contains multiple ingredients, what ingredients the food consists of
+
+# Interactable objects: furniture, customers
+
+![image](https://user-images.githubusercontent.com/43032726/167306799-74723cd3-30d9-4b9a-9a40-92e1f44b9d9c.png)
+
+
+# The rest: utilities, UI
+
+![image](https://user-images.githubusercontent.com/43032726/167306826-38e2950c-1d28-4e3d-b51d-ee7c6511ef97.png)
