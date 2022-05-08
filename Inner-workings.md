@@ -31,6 +31,13 @@ Used to check all food related logic. Contains all possible meals, work-in-progr
 
 ![image](https://user-images.githubusercontent.com/43032726/167306799-74723cd3-30d9-4b9a-9a40-92e1f44b9d9c.png)
 
+All objects that the player needs to interact with extend `Interactable`. This scene+script package serves as a makeshift interface, as GDscript doesn't directly support interfaces. Interactable contains an `Area2D` called Interaction Area, and receiver methods that react to the player entering and exiting the Interaction Area. The method `interact()` is overwritten according to object functionality.
+
+### Player
+
+### Furniture
+
+### Customer
 
 # The rest: utilities, UI
 
