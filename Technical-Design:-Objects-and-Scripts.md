@@ -53,3 +53,16 @@ For now, only a ghost type customer is implemented. At initialisation, an `order
 # The rest: utilities, UI
 
 ![image](https://user-images.githubusercontent.com/43032726/167306826-38e2950c-1d28-4e3d-b51d-ee7c6511ef97.png)
+
+## Pathing
+To make the customers able to move, a pathing system was implemented. When a customer needs to move, 
+1. `Navigation2D` generates a path from the customer’s location to the goal location
+2. This array of points is made into a curve that is utilised by a `Walkable_path` that is created at runtime
+3. A `RemoteTransform2D` (child node of `Walkable_path_offset`) is assigned a customer that is to be moved
+4. The `RemoteTransform2D` updates the customer’s position according to the `Walkable_path`'s curve
+5. After the customer is moved to the goal position, the `Walkable_path` deletes itself
+
+![image](https://user-images.githubusercontent.com/43032726/167316210-bcd7dea0-94af-4a21-8d9a-9fb9dfa9f9cd.png)
+
+This implementation keeps the tree clean and makes it possible to create multiple paths easily.
+
