@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/43032726/167306725-3dc89ff7-a9d2-4557-a78e-bb413d26bbe9.png)
 
-### Restaurant
+## Restaurant
 The `Restaurant` scene is where most of the game logic handling is done. A list of customers for the day is kept in an array, and the number of customers that are yet to be served is tracked in `customers_to_serve`. The restaurant scene utilises a state manager through Godot's `group`s. 
 
 #### Begin day
@@ -20,7 +20,7 @@ A customer that is in the group "customers" waits patiently for the player to pr
 #### End day
 The `end_day` signal is received by the function `_on_Restaurant_end_day()`. The method subtracts from the days that are remaining, and launches a fading animation handled by `Transition_screen`. If there are still playable days, `begin_day()` is called. Here, an animation is played, and `start_day()` in the Restaurant scene is called. Note that `Main` calls `begin_day()` at its initiation (= `_ready()`).
 
-### Food index
+## Food index
 Used to check all food related logic. Contains all possible meals, work-in-progress meals and ingredients. This data is saved in an external [.json file]((https://github.com/ikylios/GPC2022/blob/main/src/assets/foods.json)). Each entry contains info on 
 * **name:** food name
 * **path:** path to sprite image
