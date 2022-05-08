@@ -24,7 +24,7 @@ The `end_day` signal is received by the function `_on_Restaurant_end_day()`. The
 Used to check all food related logic. Contains all possible meals, work-in-progress meals and ingredients. This data is saved in an external [.json file]((https://github.com/ikylios/GPC2022/blob/main/src/assets/foods.json)). Each entry contains info on 
 * **name:** food name
 * **path:** path to sprite image
-* food properties: **cuttable**? **friable**? **bakeable**?
+* food properties: **cuttable**? **friable**? **bakeable**? if so, has the name of the handled ingredient
 * **ingredients**: if the food is a meal, that is, it contains multiple ingredients, what ingredients the food consists of
 
 # Interactable objects: furniture, customers
