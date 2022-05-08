@@ -15,7 +15,10 @@ Each time a customer has finished a path, a signal `done_moving` is fired and re
 The method `seat_customer()` pops the first free seat in "free_seats" and the first customer in "new_customers" and moves the customer to the position of the free seat. Lastly, the customer is moved to "customers" and the seat is moved to "taken_seats".
 
 #### Serving a customer
-A customer that is in the group "customers" waits patiently for the player to prepare their order. Order management is done between the player and the customer (see Interactables). When customer `leave()`s, `leaving_seat_in_point(customer, point)` of the Restaurant scene is called. The seat that is being freed is moved back to the group "free_seats", the customer is moved to the `Exit_door`, the customer count is updated and finally, `customer_arrival()` is called. `update_customer_count()` subtracts 1 from the current count. If the amount of `customers_to_serve` is 0, the day has ended. An `end_day` signal is emitted.
+A customer that is in the group "customers" waits patiently for the player to prepare their order. Order management is done between the player and the customer (see Interactable objects). 
+
+### Customer departure
+When a customer `leave()`s, `leaving_seat_in_point(customer, point)` of the Restaurant scene is called. The seat that is being freed is moved back to the group "free_seats", the customer is moved to the `Exit_door`, the customer count is updated and finally, `customer_arrival()` is called. `update_customer_count()` subtracts 1 from the current count. If the amount of `customers_to_serve` is 0, the day has ended. An `end_day` signal is emitted.
 
 #### End day
 The `end_day` signal is received by the function `_on_Restaurant_end_day()`. The method subtracts from the days that are remaining, and launches a fading animation handled by `Transition_screen`. If there are still playable days, `begin_day()` is called. Here, an animation is played, and `start_day()` in the Restaurant scene is called. Note that `Main` calls `begin_day()` at its initiation (= `_ready()`).
