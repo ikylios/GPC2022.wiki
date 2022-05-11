@@ -1,5 +1,5 @@
 # Fine Dying
-## a relaxed restaurant management game
+### a relaxed restaurant management game
 
 [Documentation](https://github.com/ikylios/GPC2022/wiki/Documentation)
 
