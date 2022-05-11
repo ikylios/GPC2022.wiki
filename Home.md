@@ -7,4 +7,4 @@ In Fine Dying, you are the devilish owner of a little diner in the afterlife. Yo
 
 [Improvements and shortcomings](https://github.com/ikylios/GPC2022/wiki/Improvements)
 
-[Work Logs](https://github.com/ikylios/GPC2022/wiki/Work_Lggs)
+[Work-logs-and-other-personal-files](https://github.com/ikylios/GPC2022/wiki/Work-logs-and-other-personal-files)
