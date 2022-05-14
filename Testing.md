@@ -7,43 +7,43 @@ A more detailed testing of the game’s most important functionalities (in a use
 ## Delivery test
 
 ### Start menu:
-- Player can start game <span style="color:green">*yes*</span>
-- Player can quit game
+- Player can start game ✔️
+- Player can quit game ✔️
 
 ### Core game loop:
-- Player can play for 2 days before game ends
-- 2-5 customers are generated each day
-- Player can pause game
-    - Player can continue game
-    - Player can quit game
+- Player can play for 2 days before game ends ✔️
+- 2-5 customers are generated each day ✔️
+- Player can pause game ✔️
+    - Player can continue game ✔️
+    - Player can quit game ✔️
 
 ### Customers:
-- First customer arrives automatically
-- Player can seat customer with home key
-- Customer orders a meal chosen from the customer type’s specific order list
-    - A ghost orders a Spydäri (hash) or a Ranskikset (fries)
-- Player can interact with customer to see what they order
-- Player can serve meal to customer
-    - Customer rejects incorrect meal
-    - Customer accepts correct meal
-- Customer leaves after eating
+- First customer arrives automatically ✔️
+- Player can seat customer with home key ✔️
+- Customer orders a meal chosen from the customer type’s specific order list ✔️
+- Player can interact with customer to see what they order ✔️
+- Player can serve meal to customer ✔️
+    - Customer rejects incorrect meal ✔️
+    - Customer accepts correct meal ✔️
+- Customer leaves after eating ✔️
 
 ### Kitchen & cooking:
-- Player can choose an ingredient from the ingredient menu (using keyboard)
+- Player can choose an ingredient from the ingredient menu ✔️
+    - Keyboard only ❌
 - Player can prepare meals:
-    - Spydäri (hash)
-    - Fries
-    - Bread
-    - English breakfast
-    - Cucumber salad
-    - Tomato salad
-    - Basic burger
-    - Deluxe burger
+    - Spydäri (hash) ✔️
+    - Fries ✔️
+    - Bread ✔️
+    - English breakfast ✔️
+    - Cucumber salad ✔️
+    - Tomato salad ✔️
+    - Basic burger ✔️
+    - Deluxe burger ✔️
 
 ### Restaurant space:
-- Player cannot go outside restaurant space
-- Player cannot climb on walls
-- Player does not get stuck anywhere
+- Player cannot go outside restaurant space ✔️
+- Player cannot climb on walls ❌
+- Player does not get stuck anywhere ✔️
 
 ## Logging
 
