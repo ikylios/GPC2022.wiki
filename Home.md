@@ -9,3 +9,5 @@ In Fine Dying, you are the devilish owner of a little diner in the afterlife. Yo
 ## Work Logs
 Emma Ilonen (ikylios): [here](https://triangular-sandalwood-692.notion.site/ef966ced9fe749b89068dae61ca6bffc?v=5e5f607578f34675b6ed1dc1ef9e8b77)
 
+Susanna Muhli (sumuh) [here](https://docs.google.com/spreadsheets/d/1exdHURIwWdafwunq_uL4LVXnMOwwEyEuz8U6e7lFINM/edit?usp=sharing)
+
