@@ -47,4 +47,16 @@ A more detailed testing of the game’s most important functionalities (in a use
 
 ## Logging
 
-Logging is done with a simple print method. Logs can be viewed in the Godot console.
+Logging is done with a simple print method. Logs can be viewed in the Godot console. Below is an example of log messages generated during one in-game day:
+
+```
+Day begins
+Generated amount of customers: 4
+Tried to offer meal: Cucumber_Salad. Customer wants: Bread
+Tried to offer meal: Cucumber_Salad. Customer wants: Basic_Burger
+Not a fryable ingredient: dough
+Not a fryable ingredient: Basic_Burger
+Can't invite in more customers; all customers have been served for the day!
+Can't combine: Cut_Tomato, Lettuce
+Day ends. Days remaining: 1
+```
