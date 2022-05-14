@@ -7,12 +7,12 @@ A more detailed testing of the game’s most important functionalities (in a use
 ## Delivery test
 
 ### Start menu:
-- Player can start game
+- Player can start game <span style="color:green">*yes*</span>
 - Player can quit game
 
 ### Core game loop:
 - Player can play for 2 days before game ends
-- 3-[x] customers are generated each day
+- 2-5 customers are generated each day
 - Player can pause game
     - Player can continue game
     - Player can quit game
