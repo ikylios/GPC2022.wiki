@@ -29,7 +29,7 @@ A more detailed testing of the game’s most important functionalities (in a use
 
 ### Kitchen & cooking:
 - Player can choose an ingredient from the ingredient menu ✔️
-    - Keyboard only ❌
+    - Keyboard only ✔️
 - Player can prepare meals:
     - Spydäri (hash) ✔️
     - Fries ✔️
@@ -42,7 +42,7 @@ A more detailed testing of the game’s most important functionalities (in a use
 
 ### Restaurant space:
 - Player cannot go outside restaurant space ✔️
-- Player cannot climb on walls ❌
+- Player cannot climb on walls ✔️
 - Player does not get stuck anywhere ✔️
 
 ## Logging
